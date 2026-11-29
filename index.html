@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;600&display=swap">
 <style>
-:root{--paper:#f7f5ef;--ink:#141414;--lamp:#c4623f;--line:#cfcabb;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--paper:#f7f5ef;--ink:#141414;--lamp:#c4623f;--deep:#243b50;--line:#cfcabb;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 html,body{height:100%;margin:0;overflow:hidden;background:var(--paper)}
 #stage{position:fixed;inset:0;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px);transition:transform 1s cubic-bezier(.65,0,.35,1),opacity .5s ease .5s;transform-origin:50% 50%}
@@ -31,7 +31,8 @@ svg.act [data-k]:not(.on){opacity:.28}
 .wall{fill:var(--paper);stroke:var(--ink);stroke-width:2.4}
 .thin{fill:none;stroke:var(--ink);stroke-width:1}
 .lab text.n{font-size:15px;font-weight:600;letter-spacing:.3px}
-.lab text.s{font-size:12px;fill:#b0472a}
+.lab text.s{font-size:12px;fill:var(--lamp)}
+.site-footer{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:2;font:400 11px/1.2 'Archivo Narrow','Arial Narrow',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--deep);pointer-events:none}
 #hint{position:fixed;left:max(16px,env(safe-area-inset-left,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));font:400 13px "Archivo Narrow",sans-serif;color:#5b6568;transition:opacity .5s}
 #room{position:fixed;inset:0;background:var(--paper);display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .6s ease;padding:24px}
 #room.open{opacity:1;pointer-events:auto}
@@ -127,6 +128,7 @@ button:focus-visible{outline:3px solid var(--lamp);outline-offset:3px}
 </div>
 
 <div id="hint">Pasa el cursor sobre un edificio. Clic para entrar.</div>
+<div class="site-footer">José Miguel Medina / Arquitectura · Portafolio</div>
 <div id="room" role="dialog" aria-modal="true"><div class="card"><h1 id="rt"></h1><p id="rp"></p><button id="back">Volver al plano</button></div></div>
 
 <script>
