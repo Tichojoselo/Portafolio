@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#f7f5ef">
-<meta name="description" content="Selección de proyectos de arquitectura cultural de José Miguel Medina.">
-<title>Cultural | José Miguel Medina</title>
+<meta name="description" content="Proyectos de arquitectura vinculados a la cultura. Portafolio de José Miguel Medina.">
+<title>Arquitectura cultural | José Miguel Medina</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#f7f5ef;--ink:#141414;--muted:#77746c;--line:#cfcabb;--lamp:#c4623f}
+:root{--paper:#f7f5ef;--ink:#141414;--deep:#243b50;--muted:#66645e;--line:#cfcabb;--lamp:#c4623f}
 *{box-sizing:border-box}
 html{background:var(--paper);color:var(--ink)}
 body{margin:0;font-family:"Archivo Narrow","Arial Narrow",Arial,sans-serif}
@@ -23,8 +23,8 @@ a{color:inherit}
 .eyebrow{color:var(--muted);margin:0 0 9px}
 h1{font-size:clamp(44px,7vw,84px);line-height:.84;font-weight:400;letter-spacing:-.04em;text-transform:uppercase;margin:0}
 .count{color:var(--muted);padding-bottom:4px}
-.workspace{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(320px,.94fr);gap:clamp(26px,5vw,72px);flex:1;align-items:center}
-.index{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-content:center}
+.workspace{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(320px,.94fr);gap:clamp(26px,5vw,72px);flex:1;min-height:0;align-items:stretch}
+.index{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-content:start;overflow-y:auto;overscroll-behavior:contain;min-height:0;padding:2px 6px 2px 0;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
 .project{border:1px solid var(--line);padding:0;background:transparent;text-align:left;cursor:pointer;min-width:0;transition:background .22s,border-color .22s}
 .project:hover,.project:focus-visible,.project[aria-pressed=true]{background:#fff;border-color:var(--ink);outline:none}
 .thumb{display:block;aspect-ratio:1.48/1;background:#e9e5da;overflow:hidden}
@@ -33,20 +33,22 @@ h1{font-size:clamp(44px,7vw,84px);line-height:.84;font-weight:400;letter-spacing
 .project-label{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px}
 .project-name{font-size:clamp(13px,1.3vw,16px);text-transform:uppercase;letter-spacing:.025em}
 .project-no{color:var(--muted);font-size:10px}
-.preview{width:100%;max-width:560px;margin-left:auto}
-.preview-image{aspect-ratio:1.18/1;background:#e9e5da;overflow:hidden}
+.preview{width:100%;max-width:560px;margin:auto 0 auto auto;position:sticky;top:24px;align-self:center}
+.preview-image{aspect-ratio:1/1;background:#fff;overflow:hidden;padding:clamp(10px,1.5vw,18px);border:1px solid var(--line);box-shadow:0 2px 8px #1414140b}
+.preview-image svg,.preview-image img{width:100%;height:100%;display:block;object-fit:cover}
+.preview-image svg{preserveAspectRatio:xMidYMid slice}
 .preview-meta{display:grid;grid-template-columns:1fr auto;gap:16px;border-top:1px solid var(--line);margin-top:16px;padding-top:17px}
 .preview-title{font-size:clamp(24px,3vw,35px);line-height:1;text-transform:uppercase;font-weight:400;letter-spacing:-.02em;margin:0 0 8px}
 .project-type{color:var(--muted);margin:0}
-.preview-description{font:12px/1.55 Arial,sans-serif;color:#55534d;max-width:420px;margin:13px 0 0}
-.facts{font:10px/1.8 Arial,sans-serif;color:var(--muted);text-align:right;white-space:nowrap;letter-spacing:.04em}
+.preview-description{font:400 14px/1.45 "Archivo Narrow","Arial Narrow",sans-serif;color:#4d4b46;max-width:420px;margin:13px 0 0}
+.facts{font:400 11px/1.8 "Archivo Narrow","Arial Narrow",sans-serif;color:var(--deep);text-align:right;white-space:nowrap;letter-spacing:.06em}
 .open-project{display:inline-block;margin-top:17px;padding-bottom:5px;border-bottom:1px solid var(--lamp);color:var(--ink);text-decoration:none}
 .foot{display:flex;justify-content:space-between;gap:14px;border-top:1px solid var(--line);padding-top:13px;margin-top:30px;color:var(--muted);font-size:10px}
 @media(max-width:760px){
  .page{padding-top:18px}.heading{padding:36px 0 21px}
- .workspace{grid-template-columns:1fr;gap:25px}
- .preview{grid-row:1;max-width:none}.preview-image{aspect-ratio:1.55/1}
- .index{gap:8px}.project-label{padding:9px}.project-name{font-size:12px}
+ .workspace{grid-template-columns:1fr;gap:25px;min-height:auto}
+ .preview{grid-row:1;max-width:none;position:static;margin:0}.preview-image{aspect-ratio:1/1;max-width:min(100%,560px);margin:auto}
+ .index{gap:8px;overflow:visible;max-height:none}.project-label{padding:9px}.project-name{font-size:12px}
  .foot{margin-top:26px}
 }
 @media(max-width:390px){.project-no{display:none}.facts{font-size:9px}}
@@ -57,7 +59,7 @@ h1{font-size:clamp(44px,7vw,84px);line-height:.84;font-weight:400;letter-spacing
 <main class="page">
 <header class="topbar"><a class="brand" href="index.html">JM / PORTAFOLIO</a><a class="back" href="index.html">← Volver al plano</a></header>
 <section class="heading" aria-labelledby="category-title">
- <div><p class="eyebrow">Índice de proyectos / 01</p><h1 id="category-title">Cultural</h1></div>
+ <div><p class="eyebrow">Índice de proyectos / 01</p><h1 id="category-title">Arquitectura<br>cultural</h1></div>
  <span class="count">03 proyectos</span>
 </section>
 <section class="workspace">
@@ -84,7 +86,7 @@ h1{font-size:clamp(44px,7vw,84px);line-height:.84;font-weight:400;letter-spacing
  </div><div class="facts" id="preview-facts">PERÚ<br>AÑO: POR DEFINIR<br>ÁREA: POR DEFINIR</div></div>
 </article>
 </section>
-<footer class="foot"><span>José Miguel Medina / Arquitectura</span><span>Selección de proyectos culturales</span></footer>
+<footer class="foot"><span>José Miguel Medina / Arquitectura</span><span>Portafolio · 2026</span></footer>
 </main>
 <script>
 const projects=[
@@ -96,7 +98,7 @@ const buttons=[...document.querySelectorAll(".project")],image=document.getEleme
 function selectProject(index){
  const p=projects[index],svg=buttons[index].querySelector("svg").cloneNode(true);
  buttons.forEach((b,i)=>b.setAttribute("aria-pressed",String(i===index)));
- image.replaceChildren(svg);svg.setAttribute("role","img");svg.setAttribute("aria-label","Vista conceptual de "+p.title);
+ image.replaceChildren(svg);svg.setAttribute("role","img");svg.setAttribute("aria-label","Vista conceptual de "+p.title);svg.setAttribute("preserveAspectRatio","xMidYMid slice");
  document.getElementById("preview-title").textContent=p.title;
  document.getElementById("preview-type").textContent=p.type;
  document.getElementById("preview-description").textContent=p.description;
