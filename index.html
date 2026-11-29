@@ -131,6 +131,7 @@ button:focus-visible{outline:3px solid var(--lamp);outline-offset:3px}
 
 <script>
 const PAGINA_CV='profile.html'; // destino del punto «Perfil y CV»
+const PAGINA_CULTURA='cultura.html'; // destino de la categoría Cultura
 const svg=document.getElementById('plan'),stage=document.getElementById('stage'),room=document.getElementById('room');
 const INFO={
 cultura:['Proyectos de cultura','Aquí se abrirá la galería de láminas y planos de los proyectos culturales.'],
@@ -195,6 +196,7 @@ const b=svg.querySelector('.b[data-k="'+k+'"]'),r=b.getBoundingClientRect();
 stage.style.transformOrigin=(r.left+r.width/2)+'px '+(r.top+r.height/2)+'px';
 stage.style.setProperty('--z',Math.min(9,Math.max(3,innerWidth*.6/r.width)));
 set(k);stage.classList.add('zoom');
+if(k==='cultura'){setTimeout(()=>{location.href=PAGINA_CULTURA},900);return}
 if(k==='perfil'){setTimeout(()=>{location.href=PAGINA_CV},900);return}
 document.getElementById('rt').textContent=INFO[k][0];document.getElementById('rp').textContent=INFO[k][1];
 setTimeout(()=>{room.classList.add('open');document.getElementById('back').focus()},750);}
