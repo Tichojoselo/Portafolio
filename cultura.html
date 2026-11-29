@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f7f5ef">
+<meta name="description" content="Selección de proyectos de arquitectura cultural de José Miguel Medina.">
+<title>Cultural | José Miguel Medina</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f7f5ef;--ink:#141414;--muted:#77746c;--line:#cfcabb;--lamp:#c4623f}
+*{box-sizing:border-box}
+html{background:var(--paper);color:var(--ink)}
+body{margin:0;font-family:"Archivo Narrow","Arial Narrow",Arial,sans-serif}
+a{color:inherit}
+.page{min-height:100svh;padding:26px clamp(22px,4vw,64px) 30px;display:flex;flex-direction:column}
+.topbar{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:16px}
+.brand,.back,.eyebrow,.count,.project-no,.project-type,.facts,.open-project,.foot{font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+.brand,.back{text-decoration:none}.back{color:var(--muted)}.back:hover,.open-project:hover{color:var(--lamp)}
+.heading{display:flex;justify-content:space-between;align-items:flex-end;padding:clamp(34px,6vh,64px) 0 24px}
+.eyebrow{color:var(--muted);margin:0 0 9px}
+h1{font-size:clamp(44px,7vw,84px);line-height:.84;font-weight:400;letter-spacing:-.04em;text-transform:uppercase;margin:0}
+.count{color:var(--muted);padding-bottom:4px}
+.workspace{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(320px,.94fr);gap:clamp(26px,5vw,72px);flex:1;align-items:center}
+.index{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-content:center}
+.project{border:1px solid var(--line);padding:0;background:transparent;text-align:left;cursor:pointer;min-width:0;transition:background .22s,border-color .22s}
+.project:hover,.project:focus-visible,.project[aria-pressed=true]{background:#fff;border-color:var(--ink);outline:none}
+.thumb{display:block;aspect-ratio:1.48/1;background:#e9e5da;overflow:hidden}
+.thumb svg,.preview-image svg{display:block;width:100%;height:100%}
+.thumb svg{transition:transform .4s ease}.project:hover .thumb svg,.project:focus-visible .thumb svg{transform:scale(1.035)}
+.project-label{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px}
+.project-name{font-size:clamp(13px,1.3vw,16px);text-transform:uppercase;letter-spacing:.025em}
+.project-no{color:var(--muted);font-size:10px}
+.preview{width:100%;max-width:560px;margin-left:auto}
+.preview-image{aspect-ratio:1.18/1;background:#e9e5da;overflow:hidden}
+.preview-meta{display:grid;grid-template-columns:1fr auto;gap:16px;border-top:1px solid var(--line);margin-top:16px;padding-top:17px}
+.preview-title{font-size:clamp(24px,3vw,35px);line-height:1;text-transform:uppercase;font-weight:400;letter-spacing:-.02em;margin:0 0 8px}
+.project-type{color:var(--muted);margin:0}
+.preview-description{font:12px/1.55 Arial,sans-serif;color:#55534d;max-width:420px;margin:13px 0 0}
+.facts{font:10px/1.8 Arial,sans-serif;color:var(--muted);text-align:right;white-space:nowrap;letter-spacing:.04em}
+.open-project{display:inline-block;margin-top:17px;padding-bottom:5px;border-bottom:1px solid var(--lamp);color:var(--ink);text-decoration:none}
+.foot{display:flex;justify-content:space-between;gap:14px;border-top:1px solid var(--line);padding-top:13px;margin-top:30px;color:var(--muted);font-size:10px}
+@media(max-width:760px){
+ .page{padding-top:18px}.heading{padding:36px 0 21px}
+ .workspace{grid-template-columns:1fr;gap:25px}
+ .preview{grid-row:1;max-width:none}.preview-image{aspect-ratio:1.55/1}
+ .index{gap:8px}.project-label{padding:9px}.project-name{font-size:12px}
+ .foot{margin-top:26px}
+}
+@media(max-width:390px){.project-no{display:none}.facts{font-size:9px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<main class="page">
+<header class="topbar"><a class="brand" href="index.html">JM / PORTAFOLIO</a><a class="back" href="index.html">← Volver al plano</a></header>
+<section class="heading" aria-labelledby="category-title">
+ <div><p class="eyebrow">Índice de proyectos / 01</p><h1 id="category-title">Cultural</h1></div>
+ <span class="count">03 proyectos</span>
+</section>
+<section class="workspace">
+<nav class="index" aria-label="Proyectos culturales">
+<button class="project" type="button" data-project="0" aria-pressed="true">
+ <span class="thumb"><svg viewBox="0 0 420 280" aria-hidden="true"><rect width="420" height="280" fill="#d9d4c7"/><path d="M0 214 420 165v115H0" fill="#c3bcae"/><path d="m55 170 110-65 197 22-108 68z" fill="#f3efe5"/><path d="M55 170v24l199 26v-25z" fill="#b5aa98"/><path d="m254 195 108-68v24l-108 69z" fill="#8d8b80"/><path d="m110 145 54-31v64l-54 9z" fill="#344b59"/><path d="m180 122 40 6v62l-40-7z" fill="#c4623f"/><path d="m235 132 80 9-61 39-19-3z" fill="#d9d4c7"/><path d="m24 225 371-45" stroke="#f7f5ef" stroke-width="3"/><circle cx="350" cy="48" r="23" fill="#c4623f" opacity=".8"/></svg></span>
+ <span class="project-label"><span class="project-name">Museo de sitio</span><span class="project-no">01</span></span>
+</button>
+<button class="project" type="button" data-project="1" aria-pressed="false">
+ <span class="thumb"><svg viewBox="0 0 420 280" aria-hidden="true"><rect width="420" height="280" fill="#e4dfd3"/><rect y="207" width="420" height="73" fill="#c8c1b3"/><path d="M42 188v-65L206 73l172 51v64z" fill="#f7f5ef"/><path d="m42 123 164-50 172 51-168 42z" fill="#c4623f"/><path d="m78 132 128-36v92l-128 0z" fill="#294357"/><path d="m225 103 118 34v51H225z" fill="#d1cabb"/><path d="M206 73v115" stroke="#f7f5ef" stroke-width="5"/><path d="M0 224h420" stroke="#f7f5ef" stroke-width="3"/></svg></span>
+ <span class="project-label"><span class="project-name">Centro de exposiciones</span><span class="project-no">02</span></span>
+</button>
+<button class="project" type="button" data-project="2" aria-pressed="false">
+ <span class="thumb"><svg viewBox="0 0 420 280" aria-hidden="true"><rect width="420" height="280" fill="#d6d9d4"/><path d="m0 210 420-30v100H0" fill="#b9bcb4"/><path d="M44 180v-76L207 62l168 49v70l-168 37z" fill="#eeeae0"/><path d="m44 104 163-42 168 49-168 40z" fill="#243b50"/><path d="m76 115 131-33v110L76 169z" fill="#c4623f"/><path d="m230 91 113 30v47l-113 24z" fill="#a9b2ad"/><path d="m95 130v34m30-42v48m30-57v63" stroke="#f7f5ef" stroke-width="5"/></svg></span>
+ <span class="project-label"><span class="project-name">Centro de convenciones</span><span class="project-no">03</span></span>
+</button>
+</nav>
+<article class="preview" aria-live="polite">
+ <div class="preview-image" id="preview-image"><svg viewBox="0 0 420 355" role="img" aria-label="Vista conceptual del museo de sitio"><rect width="420" height="355" fill="#d9d4c7"/><path d="m0 275 420-55v135H0" fill="#c3bcae"/><path d="m35 215 125-90 230 25-132 95z" fill="#f3efe5"/><path d="M35 215v32l223 39v-41z" fill="#b5aa98"/><path d="m258 245 132-95v32l-132 104z" fill="#8d8b80"/><path d="m100 183 60-44v87l-60 12z" fill="#344b59"/><path d="m183 145 48 6v88l-48-8z" fill="#c4623f"/><path d="m250 158 95 10-87 53-8-3z" fill="#d9d4c7"/><path d="m18 293 384-53" stroke="#f7f5ef" stroke-width="4"/><circle cx="350" cy="52" r="25" fill="#c4623f" opacity=".8"/></svg></div>
+ <div class="preview-meta"><div>
+  <h2 class="preview-title" id="preview-title">Museo de sitio</h2><p class="project-type" id="preview-type">Arquitectura cultural</p>
+  <p class="preview-description" id="preview-description">Un espacio para interpretar el paisaje y acercar al visitante a la memoria del lugar. Descripción provisional para esta maqueta.</p>
+  <span class="open-project">Ficha de proyecto · próximamente</span>
+ </div><div class="facts" id="preview-facts">PERÚ<br>AÑO: POR DEFINIR<br>ÁREA: POR DEFINIR</div></div>
+</article>
+</section>
+<footer class="foot"><span>José Miguel Medina / Arquitectura</span><span>Selección de proyectos culturales</span></footer>
+</main>
+<script>
+const projects=[
+ {title:"Museo de sitio",type:"Arquitectura cultural",description:"Un espacio para interpretar el paisaje y acercar al visitante a la memoria del lugar. Descripción provisional para esta maqueta.",facts:"PERÚ<br>AÑO: POR DEFINIR<br>ÁREA: POR DEFINIR"},
+ {title:"Centro de exposiciones",type:"Equipamiento cultural",description:"Una infraestructura flexible para albergar exposiciones, encuentros y actividades públicas. Descripción provisional para esta maqueta.",facts:"PERÚ<br>AÑO: POR DEFINIR<br>ÁREA: POR DEFINIR"},
+ {title:"Centro de convenciones",type:"Equipamiento público",description:"Un conjunto concebido para reunir distintas escalas de actividad y construir una relación clara con su entorno. Descripción provisional para esta maqueta.",facts:"PERÚ<br>AÑO: POR DEFINIR<br>ÁREA: POR DEFINIR"}
+];
+const buttons=[...document.querySelectorAll(".project")],image=document.getElementById("preview-image");
+function selectProject(index){
+ const p=projects[index],svg=buttons[index].querySelector("svg").cloneNode(true);
+ buttons.forEach((b,i)=>b.setAttribute("aria-pressed",String(i===index)));
+ image.replaceChildren(svg);svg.setAttribute("role","img");svg.setAttribute("aria-label","Vista conceptual de "+p.title);
+ document.getElementById("preview-title").textContent=p.title;
+ document.getElementById("preview-type").textContent=p.type;
+ document.getElementById("preview-description").textContent=p.description;
+ document.getElementById("preview-facts").innerHTML=p.facts;
+}
+buttons.forEach((button,index)=>{
+ button.addEventListener("mouseenter",()=>selectProject(index));
+ button.addEventListener("focus",()=>selectProject(index));
+ button.addEventListener("click",()=>selectProject(index));
+});
+</script>
+</body>
+</html>
